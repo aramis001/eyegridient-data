@@ -1,0 +1,1114 @@
+{
+ "version": 1,
+ "mealType": "snacks",
+ "recipes": [
+  {
+   "id": "cottage-cheese-fruit-bowl",
+   "titleEN": "Cottage cheese and fruit bowl",
+   "titleES": "Bowl de queso cottage con fruta",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "weightLoss",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 1,
+   "meals": [
+    "breakfast",
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cup cottage cheese",
+    "1/2 cup pineapple chunks",
+    "1/2 cup strawberries, sliced",
+    "1 tbsp ground flaxseed"
+   ],
+   "ingredientsES": [
+    "1 taza de queso cottage",
+    "1/2 taza de piña en trozos",
+    "1/2 taza de fresas en rodajas",
+    "1 cda de linaza molida"
+   ],
+   "stepsEN": [
+    "Put the cottage cheese in a bowl.",
+    "Top with the fruit and flaxseed."
+   ],
+   "stepsES": [
+    "Pon el queso cottage en un bowl.",
+    "Cubre con la fruta y la linaza."
+   ],
+   "photo": "cottage-cheese-fruit-bowl.jpg"
+  },
+  {
+   "id": "yogurt-parfait-granola",
+   "titleEN": "Yogurt parfait with granola",
+   "titleES": "Parfait de yogur con granola",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 1,
+   "meals": [
+    "breakfast",
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cup Greek yogurt",
+    "1/3 cup granola",
+    "1/2 cup mixed berries",
+    "1 tsp honey"
+   ],
+   "ingredientsES": [
+    "1 taza de yogur griego",
+    "1/3 taza de granola",
+    "1/2 taza de bayas mixtas",
+    "1 cdta de miel"
+   ],
+   "stepsEN": [
+    "Layer the yogurt, granola and berries in a glass.",
+    "Drizzle with the honey."
+   ],
+   "stepsES": [
+    "Coloca capas de yogur, granola y bayas en un vaso.",
+    "Rocía con la miel."
+   ],
+   "photo": "yogurt-parfait-granola.jpg"
+  },
+  {
+   "id": "green-smoothie-bowl",
+   "titleEN": "Green smoothie bowl",
+   "titleES": "Bowl de batido verde",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "weightLoss",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 1,
+   "meals": [
+    "breakfast",
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 banana",
+    "1 cup spinach",
+    "1/2 cup Greek yogurt",
+    "1/2 cup milk",
+    "1 tbsp chia seeds"
+   ],
+   "ingredientsES": [
+    "1 banano",
+    "1 taza de espinaca",
+    "1/2 taza de yogur griego",
+    "1/2 taza de leche",
+    "1 cda de semillas de chía"
+   ],
+   "stepsEN": [
+    "Blend everything until thick.",
+    "Pour into a bowl and eat with a spoon."
+   ],
+   "stepsES": [
+    "Licúa todo hasta que quede espeso.",
+    "Sirve en un bowl y come con cuchara."
+   ],
+   "photo": "green-smoothie-bowl.jpg"
+  },
+  {
+   "id": "hummus-veggie-cups",
+   "titleEN": "Hummus and veggie cups",
+   "titleES": "Vasitos de hummus y vegetales",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cup hummus",
+    "1 cucumber, in sticks",
+    "2 carrots, in sticks",
+    "1 bell pepper, in strips",
+    "1 tsp paprika"
+   ],
+   "ingredientsES": [
+    "1 taza de hummus",
+    "1 pepino en bastones",
+    "2 zanahorias en bastones",
+    "1 chile pimiento en tiras",
+    "1 cdta de paprika"
+   ],
+   "stepsEN": [
+    "Divide the hummus into cups.",
+    "Stand the vegetable sticks in the hummus and dust with paprika."
+   ],
+   "stepsES": [
+    "Divide el hummus en vasitos.",
+    "Coloca los bastones de vegetales en el hummus y espolvorea la paprika."
+   ],
+   "photo": "hummus-veggie-cups.jpg"
+  },
+  {
+   "id": "apple-nachos",
+   "titleEN": "Apple nachos",
+   "titleES": "Nachos de manzana",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 8,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 apples, thinly sliced",
+    "2 tbsp peanut butter, warmed",
+    "2 tbsp granola",
+    "1 tbsp dark chocolate chips"
+   ],
+   "ingredientsES": [
+    "2 manzanas en rodajas finas",
+    "2 cdas de mantequilla de maní, tibia",
+    "2 cdas de granola",
+    "1 cda de chispas de chocolate oscuro"
+   ],
+   "stepsEN": [
+    "Arrange the apple slices on a plate.",
+    "Drizzle with the warm peanut butter.",
+    "Sprinkle the granola and chocolate chips."
+   ],
+   "stepsES": [
+    "Coloca las rodajas de manzana en un plato.",
+    "Rocía con la mantequilla de maní tibia.",
+    "Espolvorea la granola y las chispas de chocolate."
+   ],
+   "photo": "apple-nachos.jpg"
+  },
+  {
+   "id": "caprese-skewers",
+   "titleEN": "Caprese skewers",
+   "titleES": "Brochetas caprese",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cup cherry tomatoes",
+    "8 mini mozzarella balls",
+    "8 fresh basil leaves",
+    "1 tbsp balsamic glaze"
+   ],
+   "ingredientsES": [
+    "1 taza de tomates cherry",
+    "8 bolitas de mozzarella",
+    "8 hojas de albahaca fresca",
+    "1 cda de glaseado balsámico"
+   ],
+   "stepsEN": [
+    "Thread a tomato, basil leaf and mozzarella ball onto each skewer.",
+    "Drizzle with the balsamic glaze."
+   ],
+   "stepsES": [
+    "Ensarta un tomate, una hoja de albahaca y una bolita de mozzarella en cada brocheta.",
+    "Rocía con el glaseado balsámico."
+   ],
+   "photo": "caprese-skewers.jpg"
+  },
+  {
+   "id": "trail-mix-homemade",
+   "titleEN": "Homemade trail mix",
+   "titleES": "Mezcla de frutos secos casera",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 4,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1/2 cup almonds",
+    "1/2 cup walnuts",
+    "1/4 cup pumpkin seeds",
+    "1/4 cup raisins",
+    "2 tbsp dark chocolate chips"
+   ],
+   "ingredientsES": [
+    "1/2 taza de almendras",
+    "1/2 taza de nueces",
+    "1/4 taza de semillas de calabaza",
+    "1/4 taza de pasas",
+    "2 cdas de chispas de chocolate oscuro"
+   ],
+   "stepsEN": [
+    "Mix everything in a bowl.",
+    "Divide into 4 small bags or jars."
+   ],
+   "stepsES": [
+    "Mezcla todo en un bowl.",
+    "Divide en 4 bolsitas o frascos pequeños."
+   ],
+   "photo": "trail-mix-homemade.jpg"
+  },
+  {
+   "id": "cucumber-tuna-bites",
+   "titleEN": "Cucumber tuna bites",
+   "titleES": "Bocaditos de pepino con atún",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cucumber, in thick rounds",
+    "1 can tuna in water, drained (5 oz)",
+    "1 tbsp mayonnaise",
+    "1 tsp lemon juice",
+    "1 tbsp chopped chives"
+   ],
+   "ingredientsES": [
+    "1 pepino en rodajas gruesas",
+    "1 lata de atún en agua, escurrido (5 oz)",
+    "1 cda de mayonesa",
+    "1 cdta de jugo de limón",
+    "1 cda de cebollín picado"
+   ],
+   "stepsEN": [
+    "Mix the tuna with the mayonnaise and lemon juice.",
+    "Spoon onto the cucumber rounds and top with chives."
+   ],
+   "stepsES": [
+    "Mezcla el atún con la mayonesa y el jugo de limón.",
+    "Sirve sobre las rodajas de pepino y cubre con el cebollín."
+   ],
+   "photo": "cucumber-tuna-bites.jpg"
+  },
+  {
+   "id": "roasted-chickpeas",
+   "titleEN": "Crunchy roasted chickpeas",
+   "titleES": "Garbanzos tostados crujientes",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 35,
+   "servings": 3,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 can chickpeas, rinsed (15 oz)",
+    "1 tbsp olive oil",
+    "1 tsp paprika",
+    "1/2 tsp cumin",
+    "1/2 tsp garlic powder"
+   ],
+   "ingredientsES": [
+    "1 lata de garbanzos, enjuagados (15 oz)",
+    "1 cda de aceite de oliva",
+    "1 cdta de paprika",
+    "1/2 cdta de comino",
+    "1/2 cdta de ajo en polvo"
+   ],
+   "stepsEN": [
+    "Dry the chickpeas well and toss with the oil and spices.",
+    "Roast at 400°F (200°C) for 25–30 minutes, shaking once."
+   ],
+   "stepsES": [
+    "Seca bien los garbanzos y mézclalos con el aceite y las especias.",
+    "Hornea a 400°F (200°C) por 25–30 minutos, sacudiendo una vez."
+   ],
+   "photo": "roasted-chickpeas.jpg"
+  },
+  {
+   "id": "banana-ice-cream",
+   "titleEN": "Banana nice cream",
+   "titleES": "Helado de banano",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "3 ripe bananas, sliced and frozen",
+    "2 tbsp milk",
+    "1 tsp vanilla extract",
+    "1 tbsp cocoa powder"
+   ],
+   "ingredientsES": [
+    "3 bananos maduros, en rodajas y congelados",
+    "2 cdas de leche",
+    "1 cdta de extracto de vainilla",
+    "1 cda de cacao en polvo"
+   ],
+   "stepsEN": [
+    "Blend the frozen banana with the milk and vanilla until creamy.",
+    "Fold in the cocoa or serve plain."
+   ],
+   "stepsES": [
+    "Licúa el banano congelado con la leche y la vainilla hasta que quede cremoso.",
+    "Agrega el cacao o sirve así."
+   ],
+   "photo": "banana-ice-cream.jpg"
+  },
+  {
+   "id": "deviled-eggs",
+   "titleEN": "Classic deviled eggs",
+   "titleES": "Huevos rellenos clásicos",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 20,
+   "servings": 3,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "6 eggs",
+    "2 tbsp mayonnaise",
+    "1 tsp mustard",
+    "1 tsp vinegar",
+    "1 pinch paprika"
+   ],
+   "ingredientsES": [
+    "6 huevos",
+    "2 cdas de mayonesa",
+    "1 cdta de mostaza",
+    "1 cdta de vinagre",
+    "1 pizca de paprika"
+   ],
+   "stepsEN": [
+    "Boil the eggs 10 minutes, cool and peel.",
+    "Mash the yolks with the mayonnaise, mustard and vinegar.",
+    "Pipe into the whites and dust with paprika."
+   ],
+   "stepsES": [
+    "Hierve los huevos 10 minutos, enfría y pela.",
+    "Machaca las yemas con la mayonesa, la mostaza y el vinagre.",
+    "Rellena las claras y espolvorea la paprika."
+   ],
+   "photo": "deviled-eggs.jpg"
+  },
+  {
+   "id": "frozen-yogurt-bark",
+   "titleEN": "Frozen yogurt bark",
+   "titleES": "Corteza de yogur congelado",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 3,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 cups Greek yogurt",
+    "1 tbsp honey",
+    "1/2 cup strawberries, sliced",
+    "1/4 cup blueberries",
+    "2 tbsp granola"
+   ],
+   "ingredientsES": [
+    "2 tazas de yogur griego",
+    "1 cda de miel",
+    "1/2 taza de fresas en rodajas",
+    "1/4 taza de arándanos",
+    "2 cdas de granola"
+   ],
+   "stepsEN": [
+    "Spread the yogurt on a lined tray.",
+    "Top with the fruit and granola.",
+    "Freeze 3 hours and break into pieces."
+   ],
+   "stepsES": [
+    "Extiende el yogur en una bandeja con papel encerado.",
+    "Cubre con la fruta y la granola.",
+    "Congela 3 horas y parte en trozos."
+   ],
+   "photo": "frozen-yogurt-bark.jpg"
+  },
+  {
+   "id": "edamame-sea-salt",
+   "titleEN": "Edamame with sea salt",
+   "titleES": "Edamame con sal de mar",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "lowSodium",
+    "healthy"
+   ],
+   "minutes": 8,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 cups edamame in pods, frozen",
+    "1 tsp sea salt",
+    "1 tsp sesame oil"
+   ],
+   "ingredientsES": [
+    "2 tazas de edamame con vaina, congelado",
+    "1 cdta de sal de mar",
+    "1 cdta de aceite de ajonjolí"
+   ],
+   "stepsEN": [
+    "Boil the edamame for 4 minutes and drain.",
+    "Toss with the sesame oil and sea salt."
+   ],
+   "stepsES": [
+    "Hierve el edamame por 4 minutos y escurre.",
+    "Mezcla con el aceite de ajonjolí y la sal de mar."
+   ],
+   "photo": "edamame-sea-salt.jpg"
+  },
+  {
+   "id": "guacamole-tortilla-chips",
+   "titleEN": "Guacamole with baked chips",
+   "titleES": "Guacamole con chips horneados",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 15,
+   "servings": 3,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 avocados",
+    "1 tomato, diced",
+    "1/4 onion, finely chopped",
+    "1 lime, juiced",
+    "4 corn tortillas",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "2 aguacates",
+    "1 tomate en cubos",
+    "1/4 cebolla finamente picada",
+    "1 limón, en jugo",
+    "4 tortillas de maíz",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Cut the tortillas into triangles, brush with oil and bake until crisp.",
+    "Mash the avocados with the lime juice, fold in the tomato and onion."
+   ],
+   "stepsES": [
+    "Corta las tortillas en triángulos, unta con el aceite y hornea hasta que estén crujientes.",
+    "Machaca los aguacates con el jugo de limón, agrega el tomate y la cebolla."
+   ],
+   "photo": "guacamole-tortilla-chips.jpg"
+  },
+  {
+   "id": "berry-cheese-plate",
+   "titleEN": "Berry and cheese plate",
+   "titleES": "Plato de bayas y queso",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cup strawberries",
+    "1/2 cup blueberries",
+    "4 oz brie cheese",
+    "8 whole grain crackers",
+    "1 tbsp honey"
+   ],
+   "ingredientsES": [
+    "1 taza de fresas",
+    "1/2 taza de arándanos",
+    "4 oz de queso brie",
+    "8 galletas integrales",
+    "1 cda de miel"
+   ],
+   "stepsEN": [
+    "Arrange the cheese, berries and crackers on a plate.",
+    "Drizzle with the honey."
+   ],
+   "stepsES": [
+    "Coloca el queso, las bayas y las galletas en un plato.",
+    "Rocía con la miel."
+   ],
+   "photo": "berry-cheese-plate.jpg"
+  },
+  {
+   "id": "popcorn-chili-lime",
+   "titleEN": "Chili lime popcorn",
+   "titleES": "Palomitas con chile y limón",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 8,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1/4 cup popcorn kernels",
+    "1 tbsp olive oil",
+    "1 lime, zested and juiced",
+    "1/2 tsp chili powder"
+   ],
+   "ingredientsES": [
+    "1/4 taza de granos de palomitas",
+    "1 cda de aceite de oliva",
+    "1 limón, ralladura y jugo",
+    "1/2 cdta de chile en polvo"
+   ],
+   "stepsEN": [
+    "Pop the kernels in the oil.",
+    "Toss with the lime zest, juice and chili powder while hot."
+   ],
+   "stepsES": [
+    "Revienta los granos en el aceite.",
+    "Mezcla con la ralladura, el jugo de limón y el chile en polvo mientras están calientes."
+   ],
+   "photo": "popcorn-chili-lime.jpg"
+  },
+  {
+   "id": "frozen-banana-bites",
+   "titleEN": "Frozen banana bites",
+   "titleES": "Bocaditos de banano congelado",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 bananas, in thick slices",
+    "1/4 cup peanut butter",
+    "1/4 cup dark chocolate chips, melted"
+   ],
+   "ingredientsES": [
+    "2 bananos en rodajas gruesas",
+    "1/4 taza de mantequilla de maní",
+    "1/4 taza de chispas de chocolate oscuro, derretidas"
+   ],
+   "stepsEN": [
+    "Sandwich the slices with peanut butter.",
+    "Dip half in the melted chocolate and freeze 1 hour."
+   ],
+   "stepsES": [
+    "Arma sándwiches con las rodajas y la mantequilla de maní.",
+    "Sumerge la mitad en el chocolate derretido y congela 1 hora."
+   ],
+   "photo": "frozen-banana-bites.jpg"
+  },
+  {
+   "id": "salsa-chips-baked-pita",
+   "titleEN": "Salsa with baked pita chips",
+   "titleES": "Salsa con chips de pita horneados",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 15,
+   "servings": 3,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 whole wheat pitas",
+    "2 tomatoes, finely diced",
+    "1/4 onion, finely chopped",
+    "1 jalapeño, minced",
+    "1 lime, juiced",
+    "2 tbsp chopped cilantro",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "2 pitas integrales",
+    "2 tomates finamente picados",
+    "1/4 cebolla finamente picada",
+    "1 jalapeño picado",
+    "1 limón, en jugo",
+    "2 cdas de cilantro picado",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Cut the pitas into triangles, brush with oil and bake until crisp.",
+    "Mix the salsa ingredients and rest 10 minutes."
+   ],
+   "stepsES": [
+    "Corta las pitas en triángulos, unta con el aceite y hornea hasta que estén crujientes.",
+    "Mezcla los ingredientes de la salsa y deja reposar 10 minutos."
+   ],
+   "photo": "salsa-chips-baked-pita.jpg"
+  },
+  {
+   "id": "cheese-crackers-grapes",
+   "titleEN": "Cheese, crackers and grapes",
+   "titleES": "Queso, galletas y uvas",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 1,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 oz cheddar cheese, sliced",
+    "6 whole grain crackers",
+    "1/2 cup grapes"
+   ],
+   "ingredientsES": [
+    "2 oz de queso cheddar en rebanadas",
+    "6 galletas integrales",
+    "1/2 taza de uvas"
+   ],
+   "stepsEN": [
+    "Arrange everything on a small plate."
+   ],
+   "stepsES": [
+    "Coloca todo en un plato pequeño."
+   ],
+   "photo": "cheese-crackers-grapes.jpg"
+  },
+  {
+   "id": "ants-on-a-log",
+   "titleEN": "Ants on a log",
+   "titleES": "Hormigas en un tronco",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "3 celery stalks, in 3-inch pieces",
+    "3 tbsp peanut butter",
+    "2 tbsp raisins"
+   ],
+   "ingredientsES": [
+    "3 tallos de apio, en trozos de 3 pulgadas",
+    "3 cdas de mantequilla de maní",
+    "2 cdas de pasas"
+   ],
+   "stepsEN": [
+    "Fill the celery grooves with peanut butter.",
+    "Dot with the raisins."
+   ],
+   "stepsES": [
+    "Rellena el canal del apio con la mantequilla de maní.",
+    "Coloca las pasas encima."
+   ],
+   "photo": "ants-on-a-log.jpg"
+  },
+  {
+   "id": "mini-pita-pizzas",
+   "titleEN": "Mini pita pizzas",
+   "titleES": "Mini pizzas de pita",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 12,
+   "servings": 2,
+   "meals": [
+    "snacks",
+    "lunch"
+   ],
+   "ingredientsEN": [
+    "2 whole wheat pitas",
+    "1/4 cup crushed tomatoes",
+    "1/2 cup shredded mozzarella",
+    "1/4 bell pepper, diced",
+    "1 tsp dried oregano"
+   ],
+   "ingredientsES": [
+    "2 pitas integrales",
+    "1/4 taza de tomate triturado",
+    "1/2 taza de mozzarella rallada",
+    "1/4 chile pimiento en cubos",
+    "1 cdta de orégano seco"
+   ],
+   "stepsEN": [
+    "Spread the tomatoes on the pitas, top with cheese and pepper.",
+    "Bake at 425°F (220°C) for 8 minutes."
+   ],
+   "stepsES": [
+    "Extiende el tomate en las pitas, cubre con el queso y el pimiento.",
+    "Hornea a 425°F (220°C) por 8 minutos."
+   ],
+   "photo": "mini-pita-pizzas.jpg"
+  },
+  {
+   "id": "watermelon-feta-salad",
+   "titleEN": "Watermelon feta salad",
+   "titleES": "Ensalada de sandía y feta",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 2,
+   "meals": [
+    "snacks",
+    "lunch"
+   ],
+   "ingredientsEN": [
+    "3 cups watermelon, cubed",
+    "1/4 cup feta cheese, crumbled",
+    "8 fresh mint leaves, torn",
+    "1 tbsp lime juice"
+   ],
+   "ingredientsES": [
+    "3 tazas de sandía en cubos",
+    "1/4 taza de queso feta desmoronado",
+    "8 hojas de menta fresca, en trozos",
+    "1 cda de jugo de limón"
+   ],
+   "stepsEN": [
+    "Toss the watermelon with the lime juice.",
+    "Top with the feta and mint."
+   ],
+   "stepsES": [
+    "Mezcla la sandía con el jugo de limón.",
+    "Cubre con el feta y la menta."
+   ],
+   "photo": "watermelon-feta-salad.jpg"
+  },
+  {
+   "id": "spiced-nuts",
+   "titleEN": "Warm spiced nuts",
+   "titleES": "Nueces especiadas tibias",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 15,
+   "servings": 4,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cup mixed nuts",
+    "1 tsp olive oil",
+    "1/2 tsp smoked paprika",
+    "1/2 tsp cumin",
+    "1/4 tsp cayenne pepper"
+   ],
+   "ingredientsES": [
+    "1 taza de nueces mixtas",
+    "1 cdta de aceite de oliva",
+    "1/2 cdta de paprika ahumada",
+    "1/2 cdta de comino",
+    "1/4 cdta de pimienta de cayena"
+   ],
+   "stepsEN": [
+    "Toss the nuts with the oil and spices.",
+    "Roast at 350°F (175°C) for 10 minutes, stirring once."
+   ],
+   "stepsES": [
+    "Mezcla las nueces con el aceite y las especias.",
+    "Hornea a 350°F (175°C) por 10 minutos, moviendo una vez."
+   ],
+   "photo": "spiced-nuts.jpg"
+  },
+  {
+   "id": "yogurt-cucumber-dip",
+   "titleEN": "Yogurt cucumber dip (tzatziki style)",
+   "titleES": "Dip de yogur y pepino (estilo tzatziki)",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 10,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 cup Greek yogurt",
+    "1/2 cucumber, grated and squeezed dry",
+    "1 garlic clove, minced",
+    "1 tbsp lemon juice",
+    "1 tbsp chopped dill"
+   ],
+   "ingredientsES": [
+    "1 taza de yogur griego",
+    "1/2 pepino, rallado y exprimido",
+    "1 diente de ajo picado",
+    "1 cda de jugo de limón",
+    "1 cda de eneldo picado"
+   ],
+   "stepsEN": [
+    "Stir everything together and chill 10 minutes."
+   ],
+   "stepsES": [
+    "Mezcla todo y refrigera 10 minutos."
+   ],
+   "photo": "yogurt-cucumber-dip.jpg"
+  },
+  {
+   "id": "mango-chile-slices",
+   "titleEN": "Mango with chili and lime",
+   "titleES": "Mango con chile y limón",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 1,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 ripe mango, in spears",
+    "1 lime, juiced",
+    "1/2 tsp chili powder"
+   ],
+   "ingredientsES": [
+    "1 mango maduro, en tiras",
+    "1 limón, en jugo",
+    "1/2 cdta de chile en polvo"
+   ],
+   "stepsEN": [
+    "Arrange the mango, squeeze the lime over it and dust with the chili powder."
+   ],
+   "stepsES": [
+    "Coloca el mango, exprime el limón encima y espolvorea el chile en polvo."
+   ],
+   "photo": "mango-chile-slices.jpg"
+  },
+  {
+   "id": "breakfast-banana-split",
+   "titleEN": "Breakfast banana split",
+   "titleES": "Banana split de desayuno",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 8,
+   "servings": 1,
+   "meals": [
+    "breakfast",
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "1 banana, halved lengthwise",
+    "1/2 cup Greek yogurt",
+    "1/4 cup granola",
+    "1/4 cup strawberries, sliced",
+    "1 tsp honey"
+   ],
+   "ingredientsES": [
+    "1 banano, partido a lo largo",
+    "1/2 taza de yogur griego",
+    "1/4 taza de granola",
+    "1/4 taza de fresas en rodajas",
+    "1 cdta de miel"
+   ],
+   "stepsEN": [
+    "Lay the banana halves in a dish, top with the yogurt.",
+    "Scatter the granola and strawberries, drizzle with the honey."
+   ],
+   "stepsES": [
+    "Coloca las mitades de banano en un plato, cubre con el yogur.",
+    "Esparce la granola y las fresas, rocía con la miel."
+   ],
+   "photo": "breakfast-banana-split.jpg"
+  },
+  {
+   "id": "egg-salad-lettuce-wraps",
+   "titleEN": "Egg salad lettuce wraps",
+   "titleES": "Wraps de lechuga con ensalada de huevo",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 15,
+   "servings": 2,
+   "meals": [
+    "lunch",
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "4 eggs, hard-boiled",
+    "2 tbsp mayonnaise",
+    "1 tsp mustard",
+    "1 tbsp chopped chives",
+    "6 lettuce leaves"
+   ],
+   "ingredientsES": [
+    "4 huevos duros",
+    "2 cdas de mayonesa",
+    "1 cdta de mostaza",
+    "1 cda de cebollín picado",
+    "6 hojas de lechuga"
+   ],
+   "stepsEN": [
+    "Chop the eggs and mix with the mayonnaise, mustard and chives.",
+    "Spoon into the lettuce leaves."
+   ],
+   "stepsES": [
+    "Pica los huevos y mezcla con la mayonesa, la mostaza y el cebollín.",
+    "Sirve en las hojas de lechuga."
+   ],
+   "photo": "egg-salad-lettuce-wraps.jpg"
+  },
+  {
+   "id": "kale-chips",
+   "titleEN": "Kale chips",
+   "titleES": "Chips de kale",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "lowSodium",
+    "healthy"
+   ],
+   "minutes": 15,
+   "servings": 2,
+   "meals": [
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "4 cups kale leaves, stems removed",
+    "1 tbsp olive oil",
+    "1/2 tsp sea salt"
+   ],
+   "ingredientsES": [
+    "4 tazas de hojas de kale, sin tallos",
+    "1 cda de aceite de oliva",
+    "1/2 cdta de sal de mar"
+   ],
+   "stepsEN": [
+    "Massage the kale with the oil and salt.",
+    "Bake at 300°F (150°C) for 12 minutes until crisp."
+   ],
+   "stepsES": [
+    "Masajea el kale con el aceite y la sal.",
+    "Hornea a 300°F (150°C) por 12 minutos hasta que esté crujiente."
+   ],
+   "photo": "kale-chips.jpg"
+  },
+  {
+   "id": "zucchini-fritters",
+   "titleEN": "Zucchini fritters",
+   "titleES": "Tortitas de calabacín",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 20,
+   "servings": 2,
+   "meals": [
+    "lunch",
+    "snacks"
+   ],
+   "ingredientsEN": [
+    "2 zucchini, grated",
+    "1 egg",
+    "1/4 cup flour",
+    "1/4 cup grated Parmesan",
+    "2 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "2 calabacines rallados",
+    "1 huevo",
+    "1/4 taza de harina",
+    "1/4 taza de parmesano rallado",
+    "2 cdas de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Salt the zucchini, rest 10 minutes and squeeze dry.",
+    "Mix with the egg, flour and Parmesan, fry spoonfuls 3 minutes per side."
+   ],
+   "stepsES": [
+    "Sala el calabacín, deja reposar 10 minutos y exprime hasta que quede seco.",
+    "Mezcla con el huevo, la harina y el parmesano, fríe cucharadas 3 minutos por lado."
+   ],
+   "photo": "zucchini-fritters.jpg"
+  },
+  {
+   "id": "berry-spinach-smoothie-snack",
+   "titleEN": "Berry spinach smoothie",
+   "titleES": "Batido de bayas y espinaca",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "weightLoss",
+    "healthy"
+   ],
+   "minutes": 5,
+   "servings": 1,
+   "meals": [
+    "snacks",
+    "breakfast"
+   ],
+   "ingredientsEN": [
+    "1 cup mixed berries, frozen",
+    "1 cup spinach",
+    "1/2 banana",
+    "1 cup milk",
+    "1 tbsp ground flaxseed"
+   ],
+   "ingredientsES": [
+    "1 taza de bayas mixtas congeladas",
+    "1 taza de espinaca",
+    "1/2 banano",
+    "1 taza de leche",
+    "1 cda de linaza molida"
+   ],
+   "stepsEN": [
+    "Blend everything until smooth."
+   ],
+   "stepsES": [
+    "Licúa todo hasta que quede suave."
+   ],
+   "photo": "berry-spinach-smoothie-snack.jpg"
+  }
+ ]
+}

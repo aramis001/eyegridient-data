@@ -1,0 +1,1215 @@
+{
+ "version": 1,
+ "mealType": "dinner",
+ "recipes": [
+  {
+   "id": "mediterranean-chickpea-salad",
+   "titleEN": "Mediterranean chickpea salad",
+   "titleES": "Ensalada mediterránea de garbanzos",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "lowSodium",
+    "healthy"
+   ],
+   "minutes": 15,
+   "servings": 2,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "1 can chickpeas, rinsed (15 oz)",
+    "1 cucumber, diced",
+    "1 cup cherry tomatoes, halved",
+    "1/4 red onion, thinly sliced",
+    "2 tbsp olive oil",
+    "1 tbsp lemon juice",
+    "1/4 cup feta cheese, crumbled"
+   ],
+   "ingredientsES": [
+    "1 lata de garbanzos, enjuagados (15 oz)",
+    "1 pepino en cubos",
+    "1 taza de tomates cherry por la mitad",
+    "1/4 cebolla morada en rodajas finas",
+    "2 cdas de aceite de oliva",
+    "1 cda de jugo de limón",
+    "1/4 taza de queso feta desmoronado"
+   ],
+   "stepsEN": [
+    "Combine the chickpeas and vegetables.",
+    "Dress with olive oil and lemon juice, top with feta."
+   ],
+   "stepsES": [
+    "Combina los garbanzos y los vegetales.",
+    "Adereza con aceite de oliva y jugo de limón, cubre con el feta."
+   ],
+   "photo": "mediterranean-chickpea-salad.jpg"
+  },
+  {
+   "id": "tomato-basil-soup",
+   "titleEN": "Tomato basil soup",
+   "titleES": "Sopa de tomate y albahaca",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 30,
+   "servings": 4,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 cans crushed tomatoes (28 oz total)",
+    "1 onion, chopped",
+    "3 garlic cloves, minced",
+    "2 cups vegetable broth",
+    "1/2 cup fresh basil leaves",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "2 latas de tomate triturado (28 oz en total)",
+    "1 cebolla picada",
+    "3 dientes de ajo picados",
+    "2 tazas de caldo de vegetales",
+    "1/2 taza de hojas de albahaca fresca",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Soften the onion and garlic in the olive oil.",
+    "Add tomatoes and broth, simmer 20 minutes.",
+    "Blend with the basil until smooth."
+   ],
+   "stepsES": [
+    "Sofríe la cebolla y el ajo en el aceite de oliva.",
+    "Agrega el tomate y el caldo, cocina a fuego lento 20 minutos.",
+    "Licúa con la albahaca hasta que quede suave."
+   ],
+   "photo": "tomato-basil-soup.jpg"
+  },
+  {
+   "id": "shrimp-garlic-broccoli",
+   "titleEN": "Garlic shrimp with broccoli",
+   "titleES": "Camarones al ajo con brócoli",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "lowFat",
+    "weightLoss",
+    "healthy"
+   ],
+   "minutes": 15,
+   "servings": 2,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "12 oz shrimp, peeled",
+    "3 cups broccoli florets",
+    "3 garlic cloves, minced",
+    "1 tbsp olive oil",
+    "1/2 lemon, juiced",
+    "1 pinch chili flakes"
+   ],
+   "ingredientsES": [
+    "12 oz de camarones pelados",
+    "3 tazas de floretes de brócoli",
+    "3 dientes de ajo picados",
+    "1 cda de aceite de oliva",
+    "1/2 limón, en jugo",
+    "1 pizca de hojuelas de chile"
+   ],
+   "stepsEN": [
+    "Sear the broccoli in the olive oil for 4 minutes.",
+    "Add the shrimp and garlic, cook 3 minutes until pink.",
+    "Finish with lemon juice and chili flakes."
+   ],
+   "stepsES": [
+    "Sella el brócoli en el aceite de oliva por 4 minutos.",
+    "Agrega los camarones y el ajo, cocina 3 minutos hasta que estén rosados.",
+    "Termina con el jugo de limón y las hojuelas de chile."
+   ],
+   "photo": "shrimp-garlic-broccoli.jpg"
+  },
+  {
+   "id": "veggie-minestrone",
+   "titleEN": "Vegetable minestrone",
+   "titleES": "Minestrone de vegetales",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 35,
+   "servings": 4,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "1 onion, chopped",
+    "2 carrots, diced",
+    "2 celery stalks, chopped",
+    "1 zucchini, diced",
+    "1 can diced tomatoes (14 oz)",
+    "1 can kidney beans, rinsed (15 oz)",
+    "4 cups vegetable broth",
+    "1/2 cup small pasta"
+   ],
+   "ingredientsES": [
+    "1 cebolla picada",
+    "2 zanahorias en cubos",
+    "2 tallos de apio picados",
+    "1 calabacín en cubos",
+    "1 lata de tomate en cubos (14 oz)",
+    "1 lata de frijoles rojos, enjuagados (15 oz)",
+    "4 tazas de caldo de vegetales",
+    "1/2 taza de pasta pequeña"
+   ],
+   "stepsEN": [
+    "Sauté the onion, carrots and celery for 5 minutes.",
+    "Add the rest except the pasta, simmer 20 minutes.",
+    "Add the pasta and cook 8 more minutes."
+   ],
+   "stepsES": [
+    "Sofríe la cebolla, la zanahoria y el apio por 5 minutos.",
+    "Agrega el resto excepto la pasta, cocina a fuego lento 20 minutos.",
+    "Agrega la pasta y cocina 8 minutos más."
+   ],
+   "photo": "veggie-minestrone.jpg"
+  },
+  {
+   "id": "asian-chicken-lettuce-cups",
+   "titleEN": "Asian chicken lettuce cups",
+   "titleES": "Copas de lechuga con pollo asiático",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 18,
+   "servings": 2,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "1 chicken breast, finely diced",
+    "8 lettuce leaves",
+    "1 carrot, grated",
+    "2 tbsp soy sauce",
+    "1 tbsp honey",
+    "1 garlic clove, minced",
+    "1 tsp grated ginger",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "1 pechuga de pollo, en cubos finos",
+    "8 hojas de lechuga",
+    "1 zanahoria rallada",
+    "2 cdas de salsa de soya",
+    "1 cda de miel",
+    "1 diente de ajo picado",
+    "1 cdta de jengibre rallado",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Stir-fry the chicken in the olive oil until cooked.",
+    "Add the soy sauce, honey, garlic and ginger, cook 2 minutes.",
+    "Spoon into the lettuce leaves with the carrot."
+   ],
+   "stepsES": [
+    "Saltea el pollo en el aceite de oliva hasta que esté cocido.",
+    "Agrega la salsa de soya, la miel, el ajo y el jengibre, cocina 2 minutos.",
+    "Sirve en las hojas de lechuga con la zanahoria."
+   ],
+   "photo": "asian-chicken-lettuce-cups.jpg"
+  },
+  {
+   "id": "quinoa-chicken-soup",
+   "titleEN": "Quinoa chicken soup",
+   "titleES": "Sopa de pollo con quinoa",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "lowSodium",
+    "healthy"
+   ],
+   "minutes": 30,
+   "servings": 4,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 chicken breasts",
+    "3/4 cup quinoa, rinsed",
+    "2 carrots, sliced",
+    "2 celery stalks, chopped",
+    "1 onion, chopped",
+    "6 cups water",
+    "1 tsp dried thyme"
+   ],
+   "ingredientsES": [
+    "2 pechugas de pollo",
+    "3/4 taza de quinoa, enjuagada",
+    "2 zanahorias en rodajas",
+    "2 tallos de apio picados",
+    "1 cebolla picada",
+    "6 tazas de agua",
+    "1 cdta de tomillo seco"
+   ],
+   "stepsEN": [
+    "Simmer the chicken in the water for 15 minutes, then shred it.",
+    "Add the vegetables and quinoa, simmer 15 more minutes.",
+    "Return the chicken and season."
+   ],
+   "stepsES": [
+    "Cocina el pollo en el agua a fuego lento por 15 minutos y desmenúzalo.",
+    "Agrega los vegetales y la quinoa, cocina 15 minutos más.",
+    "Regresa el pollo y sazona."
+   ],
+   "photo": "quinoa-chicken-soup.jpg"
+  },
+  {
+   "id": "baked-chicken-thighs",
+   "titleEN": "Baked chicken thighs with herbs",
+   "titleES": "Muslos de pollo horneados con hierbas",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 45,
+   "servings": 3,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "6 chicken thighs, bone-in",
+    "1 tbsp olive oil",
+    "1 tsp paprika",
+    "1 tsp garlic powder",
+    "1 tsp dried oregano",
+    "1 lemon, halved"
+   ],
+   "ingredientsES": [
+    "6 muslos de pollo con hueso",
+    "1 cda de aceite de oliva",
+    "1 cdta de paprika",
+    "1 cdta de ajo en polvo",
+    "1 cdta de orégano seco",
+    "1 limón, por la mitad"
+   ],
+   "stepsEN": [
+    "Rub the thighs with the oil and spices.",
+    "Bake at 425°F (220°C) for 35 minutes until the skin is crisp."
+   ],
+   "stepsES": [
+    "Frota los muslos con el aceite y las especias.",
+    "Hornea a 425°F (220°C) por 35 minutos hasta que la piel esté crujiente."
+   ],
+   "photo": "baked-chicken-thighs.jpg"
+  },
+  {
+   "id": "beef-veggie-stirfry",
+   "titleEN": "Beef and vegetable stir-fry",
+   "titleES": "Salteado de res y vegetales",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 20,
+   "servings": 3,
+   "meals": [
+    "dinner",
+    "lunch"
+   ],
+   "ingredientsEN": [
+    "1 lb beef strips",
+    "2 cups broccoli florets",
+    "1 bell pepper, in strips",
+    "1 carrot, julienned",
+    "3 tbsp soy sauce",
+    "1 tbsp honey",
+    "1 tbsp olive oil",
+    "2 garlic cloves, minced"
+   ],
+   "ingredientsES": [
+    "1 lb de res en tiras",
+    "2 tazas de floretes de brócoli",
+    "1 chile pimiento en tiras",
+    "1 zanahoria en juliana",
+    "3 cdas de salsa de soya",
+    "1 cda de miel",
+    "1 cda de aceite de oliva",
+    "2 dientes de ajo picados"
+   ],
+   "stepsEN": [
+    "Sear the beef in the hot oil and set aside.",
+    "Stir-fry the vegetables, return the beef with the sauce.",
+    "Serve over rice if you like."
+   ],
+   "stepsES": [
+    "Sella la res en el aceite caliente y reserva.",
+    "Saltea los vegetales, regresa la res con la salsa.",
+    "Sirve sobre arroz si quieres."
+   ],
+   "photo": "beef-veggie-stirfry.jpg"
+  },
+  {
+   "id": "salmon-teriyaki-bowl",
+   "titleEN": "Salmon teriyaki bowl",
+   "titleES": "Bowl de salmón teriyaki",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 20,
+   "servings": 2,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 salmon fillets",
+    "1 cup cooked rice",
+    "2 cups steamed broccoli",
+    "3 tbsp teriyaki sauce",
+    "1 tsp sesame seeds"
+   ],
+   "ingredientsES": [
+    "2 filetes de salmón",
+    "1 taza de arroz cocido",
+    "2 tazas de brócoli al vapor",
+    "3 cdas de salsa teriyaki",
+    "1 cdta de semillas de ajonjolí"
+   ],
+   "stepsEN": [
+    "Sear the salmon 4 minutes per side.",
+    "Glaze with the teriyaki sauce.",
+    "Serve over rice with the broccoli and sesame seeds."
+   ],
+   "stepsES": [
+    "Sella el salmón 4 minutos por lado.",
+    "Glasea con la salsa teriyaki.",
+    "Sirve sobre el arroz con el brócoli y el ajonjolí."
+   ],
+   "photo": "salmon-teriyaki-bowl.jpg"
+  },
+  {
+   "id": "chicken-fajitas",
+   "titleEN": "Chicken fajitas",
+   "titleES": "Fajitas de pollo",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 25,
+   "servings": 3,
+   "meals": [
+    "dinner",
+    "lunch"
+   ],
+   "ingredientsEN": [
+    "2 chicken breasts, in strips",
+    "2 bell peppers, in strips",
+    "1 onion, sliced",
+    "1 tbsp olive oil",
+    "1 tsp cumin",
+    "1 tsp paprika",
+    "6 corn tortillas"
+   ],
+   "ingredientsES": [
+    "2 pechugas de pollo en tiras",
+    "2 chiles pimiento en tiras",
+    "1 cebolla en rodajas",
+    "1 cda de aceite de oliva",
+    "1 cdta de comino",
+    "1 cdta de paprika",
+    "6 tortillas de maíz"
+   ],
+   "stepsEN": [
+    "Season the chicken with cumin and paprika, sear until cooked.",
+    "Sauté the peppers and onion until charred at the edges.",
+    "Serve in warm tortillas."
+   ],
+   "stepsES": [
+    "Sazona el pollo con comino y paprika, sella hasta que esté cocido.",
+    "Saltea los pimientos y la cebolla hasta que los bordes se doren.",
+    "Sirve en tortillas calientes."
+   ],
+   "photo": "chicken-fajitas.jpg"
+  },
+  {
+   "id": "pasta-primavera",
+   "titleEN": "Pasta primavera",
+   "titleES": "Pasta primavera",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 25,
+   "servings": 3,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "8 oz penne pasta",
+    "1 zucchini, sliced",
+    "1 cup cherry tomatoes, halved",
+    "1 cup peas",
+    "2 garlic cloves, minced",
+    "2 tbsp olive oil",
+    "1/4 cup grated Parmesan"
+   ],
+   "ingredientsES": [
+    "8 oz de pasta penne",
+    "1 calabacín en rodajas",
+    "1 taza de tomates cherry por la mitad",
+    "1 taza de arvejas",
+    "2 dientes de ajo picados",
+    "2 cdas de aceite de oliva",
+    "1/4 taza de parmesano rallado"
+   ],
+   "stepsEN": [
+    "Cook the pasta, saving a cup of its water.",
+    "Sauté the vegetables with the garlic.",
+    "Toss the pasta with the vegetables, pasta water and Parmesan."
+   ],
+   "stepsES": [
+    "Cocina la pasta y guarda una taza de su agua.",
+    "Saltea los vegetales con el ajo.",
+    "Mezcla la pasta con los vegetales, el agua de pasta y el parmesano."
+   ],
+   "photo": "pasta-primavera.jpg"
+  },
+  {
+   "id": "stuffed-bell-peppers",
+   "titleEN": "Stuffed bell peppers",
+   "titleES": "Chiles pimiento rellenos",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 40,
+   "servings": 3,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "3 bell peppers, halved",
+    "1/2 lb ground turkey",
+    "1 cup cooked rice",
+    "1/2 onion, chopped",
+    "1 cup crushed tomatoes",
+    "1/4 cup shredded mozzarella",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "3 chiles pimiento, por la mitad",
+    "1/2 lb de pavo molido",
+    "1 taza de arroz cocido",
+    "1/2 cebolla picada",
+    "1 taza de tomate triturado",
+    "1/4 taza de mozzarella rallada",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Brown the turkey with the onion, mix with rice and tomatoes.",
+    "Fill the peppers, top with cheese.",
+    "Bake at 375°F (190°C) for 25 minutes."
+   ],
+   "stepsES": [
+    "Dora el pavo con la cebolla, mezcla con el arroz y el tomate.",
+    "Rellena los chiles y cubre con el queso.",
+    "Hornea a 375°F (190°C) por 25 minutos."
+   ],
+   "photo": "stuffed-bell-peppers.jpg"
+  },
+  {
+   "id": "garlic-butter-shrimp-pasta",
+   "titleEN": "Garlic butter shrimp pasta",
+   "titleES": "Pasta con camarones al ajo y mantequilla",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 18,
+   "servings": 2,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "6 oz spaghetti",
+    "12 oz shrimp, peeled",
+    "3 tbsp butter",
+    "3 garlic cloves, minced",
+    "2 tbsp chopped parsley",
+    "1/2 lemon, juiced"
+   ],
+   "ingredientsES": [
+    "6 oz de espagueti",
+    "12 oz de camarones pelados",
+    "3 cdas de mantequilla",
+    "3 dientes de ajo picados",
+    "2 cdas de perejil picado",
+    "1/2 limón, en jugo"
+   ],
+   "stepsEN": [
+    "Cook the spaghetti, saving some pasta water.",
+    "Sear the shrimp, melt the butter with the garlic.",
+    "Toss everything with parsley and lemon."
+   ],
+   "stepsES": [
+    "Cocina el espagueti y guarda un poco del agua de pasta.",
+    "Sella los camarones, derrite la mantequilla con el ajo.",
+    "Mezcla todo con el perejil y el limón."
+   ],
+   "photo": "garlic-butter-shrimp-pasta.jpg"
+  },
+  {
+   "id": "chicken-tikka-skewers",
+   "titleEN": "Chicken tikka skewers",
+   "titleES": "Brochetas de pollo tikka",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 30,
+   "servings": 3,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 chicken breasts, cubed",
+    "1/2 cup Greek yogurt",
+    "1 tbsp tikka masala spice mix",
+    "1 bell pepper, in chunks",
+    "1 onion, in chunks",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "2 pechugas de pollo en cubos",
+    "1/2 taza de yogur griego",
+    "1 cda de mezcla de especias tikka masala",
+    "1 chile pimiento en trozos",
+    "1 cebolla en trozos",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Marinate the chicken in the yogurt and spices for 15 minutes.",
+    "Thread onto skewers with the pepper and onion.",
+    "Grill 12 minutes, turning, until charred at the edges."
+   ],
+   "stepsES": [
+    "Marina el pollo en el yogur y las especias por 15 minutos.",
+    "Ensarta en las brochetas con el pimiento y la cebolla.",
+    "Asa 12 minutos, volteando, hasta que los bordes se doren."
+   ],
+   "photo": "chicken-tikka-skewers.jpg"
+  },
+  {
+   "id": "blackened-tilapia",
+   "titleEN": "Blackened tilapia",
+   "titleES": "Tilapia ennegrecida",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "lowFat",
+    "weightLoss",
+    "healthy"
+   ],
+   "minutes": 12,
+   "servings": 2,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 tilapia fillets",
+    "1 tsp paprika",
+    "1/2 tsp garlic powder",
+    "1/2 tsp onion powder",
+    "1/4 tsp cayenne pepper",
+    "1 tbsp olive oil",
+    "1/2 lemon"
+   ],
+   "ingredientsES": [
+    "2 filetes de tilapia",
+    "1 cdta de paprika",
+    "1/2 cdta de ajo en polvo",
+    "1/2 cdta de cebolla en polvo",
+    "1/4 cdta de pimienta de cayena",
+    "1 cda de aceite de oliva",
+    "1/2 limón"
+   ],
+   "stepsEN": [
+    "Coat the fillets with the spice mix.",
+    "Sear in hot oil 3 minutes per side.",
+    "Serve with lemon."
+   ],
+   "stepsES": [
+    "Cubre los filetes con la mezcla de especias.",
+    "Sella en aceite caliente 3 minutos por lado.",
+    "Sirve con limón."
+   ],
+   "photo": "blackened-tilapia.jpg"
+  },
+  {
+   "id": "veggie-tofu-curry",
+   "titleEN": "Vegetable tofu curry",
+   "titleES": "Curry de vegetales y tofu",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 25,
+   "servings": 3,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "14 oz firm tofu, cubed",
+    "1 can coconut milk (13.5 oz)",
+    "2 tbsp red curry paste",
+    "1 bell pepper, sliced",
+    "1 cup green beans",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "14 oz de tofu firme, en cubos",
+    "1 lata de leche de coco (13.5 oz)",
+    "2 cdas de pasta de curry rojo",
+    "1 chile pimiento en tiras",
+    "1 taza de ejotes",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Crisp the tofu in the oil and set aside.",
+    "Simmer the vegetables in the coconut milk and curry paste.",
+    "Return the tofu and serve over rice."
+   ],
+   "stepsES": [
+    "Dora el tofu en el aceite y reserva.",
+    "Cocina los vegetales en la leche de coco con la pasta de curry.",
+    "Regresa el tofu y sirve sobre arroz."
+   ],
+   "photo": "veggie-tofu-curry.jpg"
+  },
+  {
+   "id": "chicken-parmesan-light",
+   "titleEN": "Light chicken parmesan",
+   "titleES": "Pollo a la parmesana ligero",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 30,
+   "servings": 2,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 chicken breasts",
+    "1/2 cup breadcrumbs",
+    "1 cup crushed tomatoes",
+    "1/2 cup shredded mozzarella",
+    "2 tbsp grated Parmesan",
+    "1 egg, beaten"
+   ],
+   "ingredientsES": [
+    "2 pechugas de pollo",
+    "1/2 taza de pan rallado",
+    "1 taza de tomate triturado",
+    "1/2 taza de mozzarella rallada",
+    "2 cdas de parmesano rallado",
+    "1 huevo, batido"
+   ],
+   "stepsEN": [
+    "Coat the chicken in egg and breadcrumbs, bake until crisp.",
+    "Top with tomatoes and cheeses.",
+    "Bake until the cheese melts."
+   ],
+   "stepsES": [
+    "Pasa el pollo por el huevo y el pan rallado, hornea hasta que esté crujiente.",
+    "Cubre con el tomate y los quesos.",
+    "Hornea hasta que el queso se derrita."
+   ],
+   "photo": "chicken-parmesan-light.jpg"
+  },
+  {
+   "id": "pork-chops-apples",
+   "titleEN": "Pork chops with apples",
+   "titleES": "Chuletas de cerdo con manzana",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 25,
+   "servings": 2,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 pork chops",
+    "1 apple, sliced",
+    "1/2 onion, sliced",
+    "1 tbsp butter",
+    "1 tsp dried thyme",
+    "1 tbsp olive oil"
+   ],
+   "ingredientsES": [
+    "2 chuletas de cerdo",
+    "1 manzana en rodajas",
+    "1/2 cebolla en rodajas",
+    "1 cda de mantequilla",
+    "1 cdta de tomillo seco",
+    "1 cda de aceite de oliva"
+   ],
+   "stepsEN": [
+    "Sear the chops 4 minutes per side and set aside.",
+    "Soften the apple and onion in the butter with the thyme.",
+    "Serve the apple mixture over the chops."
+   ],
+   "stepsES": [
+    "Sella las chuletas 4 minutos por lado y reserva.",
+    "Suaviza la manzana y la cebolla en la mantequilla con el tomillo.",
+    "Sirve la mezcla de manzana sobre las chuletas."
+   ],
+   "photo": "pork-chops-apples.jpg"
+  },
+  {
+   "id": "chicken-noodle-soup-classic",
+   "titleEN": "Classic chicken noodle soup",
+   "titleES": "Sopa clásica de pollo con fideos",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "healthy"
+   ],
+   "minutes": 35,
+   "servings": 4,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 chicken breasts",
+    "2 carrots, sliced",
+    "2 celery stalks, chopped",
+    "1 onion, chopped",
+    "4 oz egg noodles",
+    "8 cups water",
+    "1 tsp dried thyme"
+   ],
+   "ingredientsES": [
+    "2 pechugas de pollo",
+    "2 zanahorias en rodajas",
+    "2 tallos de apio picados",
+    "1 cebolla picada",
+    "4 oz de fideos de huevo",
+    "8 tazas de agua",
+    "1 cdta de tomillo seco"
+   ],
+   "stepsEN": [
+    "Simmer the chicken and vegetables in the water for 20 minutes.",
+    "Shred the chicken, add the noodles and cook 7 minutes."
+   ],
+   "stepsES": [
+    "Cocina el pollo y los vegetales en el agua a fuego lento por 20 minutos.",
+    "Desmenuza el pollo, agrega los fideos y cocina 7 minutos."
+   ],
+   "photo": "chicken-noodle-soup-classic.jpg"
+  },
+  {
+   "id": "falafel-pita",
+   "titleEN": "Falafel pita",
+   "titleES": "Pita con falafel",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 25,
+   "servings": 2,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "1 can chickpeas, rinsed (15 oz)",
+    "1/2 onion, chopped",
+    "2 garlic cloves",
+    "1/4 cup flour",
+    "1 tsp cumin",
+    "2 whole wheat pitas",
+    "1 cup lettuce, shredded",
+    "1/4 cup plain yogurt"
+   ],
+   "ingredientsES": [
+    "1 lata de garbanzos, enjuagados (15 oz)",
+    "1/2 cebolla picada",
+    "2 dientes de ajo",
+    "1/4 taza de harina",
+    "1 cdta de comino",
+    "2 pitas integrales",
+    "1 taza de lechuga en tiras",
+    "1/4 taza de yogur natural"
+   ],
+   "stepsEN": [
+    "Blend the chickpeas with the onion, garlic, flour and cumin into a coarse paste.",
+    "Form patties and pan-fry 3 minutes per side.",
+    "Serve in warm pitas with lettuce and yogurt."
+   ],
+   "stepsES": [
+    "Licúa los garbanzos con la cebolla, el ajo, la harina y el comino hasta formar una pasta gruesa.",
+    "Forma tortitas y fríe 3 minutos por lado.",
+    "Sirve en pitas calientes con lechuga y yogur."
+   ],
+   "photo": "falafel-pita.jpg"
+  },
+  {
+   "id": "miso-soup-tofu",
+   "titleEN": "Miso soup with tofu",
+   "titleES": "Sopa de miso con tofu",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "lowSodium",
+    "healthy"
+   ],
+   "minutes": 12,
+   "servings": 2,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "3 cups water",
+    "3 tbsp miso paste",
+    "7 oz tofu, cubed",
+    "2 green onions, sliced",
+    "1/2 cup wakame seaweed, soaked"
+   ],
+   "ingredientsES": [
+    "3 tazas de agua",
+    "3 cdas de pasta de miso",
+    "7 oz de tofu en cubos",
+    "2 cebollines en rodajas",
+    "1/2 taza de alga wakame, remojada"
+   ],
+   "stepsEN": [
+    "Heat the water, whisk in the miso.",
+    "Add the tofu and wakame, warm 3 minutes without boiling."
+   ],
+   "stepsES": [
+    "Calienta el agua y disuelve el miso.",
+    "Agrega el tofu y el wakame, calienta 3 minutos sin hervir."
+   ],
+   "photo": "miso-soup-tofu.jpg"
+  },
+  {
+   "id": "steak-fajita-bowl",
+   "titleEN": "Steak fajita bowl",
+   "titleES": "Bowl de fajitas de res",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 22,
+   "servings": 2,
+   "meals": [
+    "dinner",
+    "lunch"
+   ],
+   "ingredientsEN": [
+    "1 lb flank steak",
+    "2 bell peppers, sliced",
+    "1 onion, sliced",
+    "1 cup cooked rice",
+    "1 tbsp olive oil",
+    "1 tsp cumin",
+    "1 tsp paprika",
+    "1/2 avocado, sliced"
+   ],
+   "ingredientsES": [
+    "1 lb de falda de res",
+    "2 chiles pimiento en tiras",
+    "1 cebolla en rodajas",
+    "1 taza de arroz cocido",
+    "1 cda de aceite de oliva",
+    "1 cdta de comino",
+    "1 cdta de paprika",
+    "1/2 aguacate en rodajas"
+   ],
+   "stepsEN": [
+    "Sear the steak 4 minutes per side, rest and slice.",
+    "Char the peppers and onion in the same pan.",
+    "Serve over rice with the avocado."
+   ],
+   "stepsES": [
+    "Sella la res 4 minutos por lado, deja reposar y corta.",
+    "Dora los pimientos y la cebolla en el mismo sartén.",
+    "Sirve sobre el arroz con el aguacate."
+   ],
+   "photo": "steak-fajita-bowl.jpg"
+  },
+  {
+   "id": "ratatouille",
+   "titleEN": "Ratatouille",
+   "titleES": "Ratatouille",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "lowSodium",
+    "healthy"
+   ],
+   "minutes": 40,
+   "servings": 4,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "1 eggplant, diced",
+    "2 zucchini, sliced",
+    "1 bell pepper, diced",
+    "1 onion, chopped",
+    "2 cans diced tomatoes (28 oz total)",
+    "3 garlic cloves, minced",
+    "2 tbsp olive oil",
+    "1 tsp herbes de Provence"
+   ],
+   "ingredientsES": [
+    "1 berenjena en cubos",
+    "2 calabacines en rodajas",
+    "1 chile pimiento en cubos",
+    "1 cebolla picada",
+    "2 latas de tomate en cubos (28 oz en total)",
+    "3 dientes de ajo picados",
+    "2 cdas de aceite de oliva",
+    "1 cdta de hierbas de Provenza"
+   ],
+   "stepsEN": [
+    "Soften the onion and pepper in the olive oil.",
+    "Add the rest and simmer 30 minutes until silky."
+   ],
+   "stepsES": [
+    "Sofríe la cebolla y el pimiento en el aceite de oliva.",
+    "Agrega el resto y cocina a fuego lento 30 minutos hasta que quede suave."
+   ],
+   "photo": "ratatouille.jpg"
+  },
+  {
+   "id": "lemon-herb-cod",
+   "titleEN": "Lemon herb cod",
+   "titleES": "Bacalao al limón y hierbas",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "lowFat",
+    "weightLoss",
+    "healthy"
+   ],
+   "minutes": 18,
+   "servings": 2,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 cod fillets",
+    "1 lemon, half juiced and half sliced",
+    "1 tbsp olive oil",
+    "1 tsp dried dill",
+    "2 garlic cloves, minced"
+   ],
+   "ingredientsES": [
+    "2 filetes de bacalao",
+    "1 limón, mitad en jugo y mitad en rodajas",
+    "1 cda de aceite de oliva",
+    "1 cdta de eneldo seco",
+    "2 dientes de ajo picados"
+   ],
+   "stepsEN": [
+    "Season the cod with the oil, dill, garlic and lemon juice.",
+    "Bake at 400°F (200°C) for 12 minutes with the lemon slices on top."
+   ],
+   "stepsES": [
+    "Sazona el bacalao con el aceite, el eneldo, el ajo y el jugo de limón.",
+    "Hornea a 400°F (200°C) por 12 minutos con las rodajas de limón encima."
+   ],
+   "photo": "lemon-herb-cod.jpg"
+  },
+  {
+   "id": "chicken-shawarma-plate",
+   "titleEN": "Chicken shawarma plate",
+   "titleES": "Plato de shawarma de pollo",
+   "tags": [
+    "lowSugar",
+    "lowCarb",
+    "healthy"
+   ],
+   "minutes": 30,
+   "servings": 3,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "2 chicken breasts, sliced",
+    "1 tbsp shawarma spice mix",
+    "1 tbsp olive oil",
+    "2 cups shredded lettuce",
+    "1 tomato, diced",
+    "1/4 cup plain yogurt",
+    "1 garlic clove, minced"
+   ],
+   "ingredientsES": [
+    "2 pechugas de pollo en tiras",
+    "1 cda de mezcla de especias shawarma",
+    "1 cda de aceite de oliva",
+    "2 tazas de lechuga en tiras",
+    "1 tomate en cubos",
+    "1/4 taza de yogur natural",
+    "1 diente de ajo picado"
+   ],
+   "stepsEN": [
+    "Marinate the chicken in the spices and oil for 10 minutes.",
+    "Sear until charred at the edges.",
+    "Serve over lettuce and tomato with the garlic yogurt."
+   ],
+   "stepsES": [
+    "Marina el pollo en las especias y el aceite por 10 minutos.",
+    "Sella hasta que los bordes se doren.",
+    "Sirve sobre la lechuga y el tomate con el yogur al ajo."
+   ],
+   "photo": "chicken-shawarma-plate.jpg"
+  },
+  {
+   "id": "spinach-ricotta-stuffed-shells",
+   "titleEN": "Spinach ricotta stuffed shells",
+   "titleES": "Conchas rellenas de espinaca y ricotta",
+   "tags": [
+    "healthy"
+   ],
+   "minutes": 35,
+   "servings": 3,
+   "meals": [
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "12 jumbo pasta shells",
+    "1 1/2 cups ricotta cheese",
+    "2 cups spinach, chopped",
+    "1 1/2 cups crushed tomatoes",
+    "1/2 cup shredded mozzarella",
+    "1 egg"
+   ],
+   "ingredientsES": [
+    "12 conchas de pasta jumbo",
+    "1 1/2 tazas de queso ricotta",
+    "2 tazas de espinaca picada",
+    "1 1/2 tazas de tomate triturado",
+    "1/2 taza de mozzarella rallada",
+    "1 huevo"
+   ],
+   "stepsEN": [
+    "Cook the shells, fill with the ricotta, spinach and egg mix.",
+    "Cover with tomatoes and mozzarella.",
+    "Bake at 375°F (190°C) for 20 minutes."
+   ],
+   "stepsES": [
+    "Cocina las conchas, rellena con la mezcla de ricotta, espinaca y huevo.",
+    "Cubre con el tomate y la mozzarella.",
+    "Hornea a 375°F (190°C) por 20 minutos."
+   ],
+   "photo": "spinach-ricotta-stuffed-shells.jpg"
+  },
+  {
+   "id": "grilled-veggie-platter",
+   "titleEN": "Grilled vegetable platter",
+   "titleES": "Parrillada de vegetales",
+   "tags": [
+    "lowSugar",
+    "lowFat",
+    "lowSodium",
+    "healthy"
+   ],
+   "minutes": 20,
+   "servings": 3,
+   "meals": [
+    "dinner",
+    "lunch"
+   ],
+   "ingredientsEN": [
+    "2 zucchini, in planks",
+    "1 eggplant, in rounds",
+    "2 bell peppers, quartered",
+    "1 red onion, in wedges",
+    "2 tbsp olive oil",
+    "1 tbsp balsamic vinegar"
+   ],
+   "ingredientsES": [
+    "2 calabacines en láminas",
+    "1 berenjena en rodajas",
+    "2 chiles pimiento en cuartos",
+    "1 cebolla morada en gajos",
+    "2 cdas de aceite de oliva",
+    "1 cda de vinagre balsámico"
+   ],
+   "stepsEN": [
+    "Brush the vegetables with the olive oil.",
+    "Grill 4–5 minutes per side until charred and tender.",
+    "Drizzle with the balsamic vinegar."
+   ],
+   "stepsES": [
+    "Unta los vegetales con el aceite de oliva.",
+    "Asa 4–5 minutos por lado hasta que estén dorados y tiernos.",
+    "Rocía con el vinagre balsámico."
+   ],
+   "photo": "grilled-veggie-platter.jpg"
+  },
+  {
+   "id": "french-onion-soup-light",
+   "titleEN": "Light French onion soup",
+   "titleES": "Sopa de cebolla francesa ligera",
+   "tags": [
+    "lowSugar",
+    "healthy"
+   ],
+   "minutes": 45,
+   "servings": 3,
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "ingredientsEN": [
+    "4 onions, thinly sliced",
+    "1 tbsp butter",
+    "1 tbsp olive oil",
+    "4 cups beef broth",
+    "3 slices whole grain bread, toasted",
+    "1/2 cup shredded Gruyère"
+   ],
+   "ingredientsES": [
+    "4 cebollas en rodajas finas",
+    "1 cda de mantequilla",
+    "1 cda de aceite de oliva",
+    "4 tazas de caldo de res",
+    "3 rebanadas de pan integral tostado",
+    "1/2 taza de Gruyère rallado"
+   ],
+   "stepsEN": [
+    "Caramelize the onions in the butter and oil for 30 minutes.",
+    "Add the broth and simmer 10 minutes.",
+    "Top with the toast and cheese, broil until bubbling."
+   ],
+   "stepsES": [
+    "Carameliza las cebollas en la mantequilla y el aceite por 30 minutos.",
+    "Agrega el caldo y cocina a fuego lento 10 minutos.",
+    "Cubre con el pan tostado y el queso, gratina hasta que burbujee."
+   ],
+   "photo": "french-onion-soup-light.jpg"
+  }
+ ]
+}
